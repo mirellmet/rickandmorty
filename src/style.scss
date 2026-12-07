@@ -1,0 +1,139 @@
+@use "bulma/sass";
+
+:root {
+    font-family: Arial, sans-serif;
+    color: #f0f0f0;
+    background: #101820;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background:
+        radial-gradient(circle at 50% 0%, #245044 0%, transparent 45%),
+        #101820;
+}
+
+.container {
+    max-width: 1400px !important;
+    padding: 30px 24px;
+}
+
+.app-header {
+    text-align: center;
+    padding: 30px 15px 40px;
+}
+
+.app-title {
+    color: #b7f34a;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 900;
+    text-shadow: 0 0 18px #75d66b;
+}
+
+.app-subtitle {
+    color: #d5e8d0;
+    font-size: 1.1rem;
+    margin-top: 12px;
+}
+
+.input {
+    background: #202e35;
+    border: 2px solid #70c45c;
+    color: white;
+}
+
+.input::placeholder {
+    color: #b6c5bd;
+}
+
+.button.is-info {
+    background: #a7db42;
+    color: #14251b;
+    border: none;
+    font-weight: bold;
+}
+
+.button.is-info:hover {
+    background: #c4f36a;
+}
+
+.character-card {
+    height: 100%;
+    overflow: hidden;
+    background: #202e35;
+    border: 1px solid #527d62;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px #00000055;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.character-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px #78d66b44;
+}
+
+.character-card .card-image img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.character-card .card-content {
+    background: #202e35;
+}
+
+.character-name {
+    color: #b7f34a !important;
+}
+
+.character-status {
+    color: #e4eee6;
+    margin-bottom: 20px;
+}
+
+.status-indicator {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 7px;
+    background: #999;
+}
+
+.status-indicator.alive {
+    background: #55cc44;
+}
+
+.status-indicator.dead {
+    background: #e34b4b;
+}
+
+.character-info {
+    color: #e0e9e2;
+    overflow-wrap: anywhere;
+}
+
+.info-label {
+    color: #9daea3;
+    font-size: 0.85rem;
+    margin-top: 12px;
+}
+
+.notification {
+    margin-top: 20px;
+}
+
+.has-text-centered {
+    color: #b7f34a;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .character-card .card-image img {
+        height: auto;
+    }
+}
